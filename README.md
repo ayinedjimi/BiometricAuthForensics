@@ -491,6 +491,14 @@ Taux échec: 30% <- SUSPECT
 - --
 
 
+# 🚀 Vérifier service WbioSrvc
+
+# 🚀 Démarrer si arrêté
+
+# 🚀 Device Manager
+
+# 🚀 PowerShell
+
 ## Limitations
 
 ### Event Log Retention
@@ -527,14 +535,6 @@ Event ID 4105 peut contenir `MatchScore` (0.0 à 1.0).
 
 - --
 
-
-# 🚀 Vérifier service WbioSrvc
-
-# 🚀 Démarrer si arrêté
-
-# 🚀 Device Manager
-
-# 🚀 PowerShell
 
 ## 🔧 Dépannage
 
@@ -747,6 +747,14 @@ Respecter RGPD et vie privée utilisateurs.
 
 **BiometricAuthForensics - Analyse Windows Hello Forensics (Métadonnées Uniquement)**
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
