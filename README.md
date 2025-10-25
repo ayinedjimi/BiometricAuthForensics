@@ -415,6 +415,14 @@ Timestamp;Utilisateur;TypeBio;DatabaseID;Réussite;TauxÉchec;Notes
 - --
 
 
+# 🚀 Vérifier service WbioSrvc
+
+# 🚀 Démarrer si arrêté
+
+# 🚀 Device Manager
+
+# 🚀 PowerShell
+
 ## Scénarios Forensics
 
 ### Détection Tentatives Brute-Force
@@ -490,14 +498,6 @@ Taux échec: 30% <- SUSPECT
 
 - --
 
-
-# 🚀 Vérifier service WbioSrvc
-
-# 🚀 Démarrer si arrêté
-
-# 🚀 Device Manager
-
-# 🚀 PowerShell
 
 ## Limitations
 
@@ -747,6 +747,14 @@ Respecter RGPD et vie privée utilisateurs.
 
 **BiometricAuthForensics - Analyse Windows Hello Forensics (Métadonnées Uniquement)**
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
