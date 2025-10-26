@@ -396,6 +396,14 @@ C:\Windows\System32\WinBioDatabase\
 - --
 
 
+# 🚀 Vérifier service WbioSrvc
+
+# 🚀 Démarrer si arrêté
+
+# 🚀 Device Manager
+
+# 🚀 PowerShell
+
 ## Format CSV Export
 
 **En-tête** :
@@ -414,14 +422,6 @@ Timestamp;Utilisateur;TypeBio;DatabaseID;Réussite;TauxÉchec;Notes
 
 - --
 
-
-# 🚀 Vérifier service WbioSrvc
-
-# 🚀 Démarrer si arrêté
-
-# 🚀 Device Manager
-
-# 🚀 PowerShell
 
 ## Scénarios Forensics
 
@@ -747,6 +747,14 @@ Respecter RGPD et vie privée utilisateurs.
 
 **BiometricAuthForensics - Analyse Windows Hello Forensics (Métadonnées Uniquement)**
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
