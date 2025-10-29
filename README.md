@@ -374,6 +374,14 @@ C:\Windows\System32\WinBioDatabase\
 - --
 
 
+# 🚀 Vérifier service WbioSrvc
+
+# 🚀 Démarrer si arrêté
+
+# 🚀 Device Manager
+
+# 🚀 PowerShell
+
 ## Logging
 
 **Fichier** : `BiometricAuthForensics.log` (même répertoire)
@@ -395,14 +403,6 @@ C:\Windows\System32\WinBioDatabase\
 
 - --
 
-
-# 🚀 Vérifier service WbioSrvc
-
-# 🚀 Démarrer si arrêté
-
-# 🚀 Device Manager
-
-# 🚀 PowerShell
 
 ## Format CSV Export
 
@@ -747,6 +747,14 @@ Respecter RGPD et vie privée utilisateurs.
 
 **BiometricAuthForensics - Analyse Windows Hello Forensics (Métadonnées Uniquement)**
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
